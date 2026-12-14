@@ -1,0 +1,21 @@
+Paper ID,Domain,Dataset Name,Dataset URL or Direct Search Keyword (if URL wasnt exist),Source Code / Project URL
+Honorable Mention,Crowd Counting & Density Estimation,CrowdVerse (CVPR 2026 Findings; 1M+ Crowd Images),https://github.com/longziyu/CrowdVerse,https://github.com/longziyu/CrowdVerse
+Honorable Mention,Crowd Counting & Density Estimation,FDST (Fudan-ShanghaiTech Video Crowd Counting),https://github.com/sweetyy83/Lstn_fdst_dataset,https://github.com/sweetyy83/Lstn_fdst_dataset
+Honorable Mention,Crowd Counting & Density Estimation,GCC (GTA5 Synthetic Crowd Counting; 15212 Scenes),https://gjy3035.github.io/GCC-CL/,https://gjy3035.github.io/GCC-CL/
+Honorable Mention,Detection & Tracking / Trajectory Prediction,PANDA (CVPR 2020; Gigapixel Wide-FoV Crowd Video Benchmark),http://www.panda-dataset.com,https://gigavision.cn/
+Honorable Mention,Detection & Tracking / Trajectory Prediction,GigaTraj (CVPR 2024; 15520 Minute-Level Gigapixel Trajectories),https://www.gigavision.ai,https://gigavision.cn/
+Honorable Mention,Detection & Tracking / Trajectory Prediction,IndoorCrowd (CVPR 2026; Face-Blurred Indoor Det/Seg/MOT),https://huggingface.co/datasets/sebnae/IndoorCrowd,https://github.com/SheepSeb/IndoorCrowd
+Honorable Mention,Detection & Tracking / Trajectory Prediction,CroHD / Head Tracking 21 (Dense Elevated Head Tracking),https://motchallenge.net/data/Head_Tracking_21/,https://motchallenge.net/data/Head_Tracking_21/
+Honorable Mention,Detection & Tracking / Trajectory Prediction,DanceTrack (Uniform-Appearance Non-Linear Group MOT),https://github.com/DanceTrack/DanceTrack,https://github.com/DanceTrack/DanceTrack
+Honorable Mention,Detection & Tracking / Trajectory Prediction,ATC Shopping Center 3D Pedestrian Tracking (92 Days),https://dil.atr.jp/crest2010_HRI/ATC_dataset/,https://dil.atr.jp/crest2010_HRI/ATC_dataset/
+Honorable Mention,Detection & Tracking / Trajectory Prediction,THOR-MAGNI (6D Indoor Human-Robot Motion & Gaze),https://zenodo.org/records/13865754,https://github.com/tmralmeida/thor-magni-tools
+Honorable Mention,Video Anomaly & Safety Monitoring,SurveillanceVQA-589K (589K Surveillance QA Pairs),https://huggingface.co/datasets/fei213/SurveillanceVQA-589K,https://huggingface.co/datasets/fei213/SurveillanceVQA-589K
+Honorable Mention,Video Anomaly & Safety Monitoring,UCA (UCF-Crime Fine-Grained Video-Language Annotations),https://github.com/Xuange923/Surveillance-Video-Understanding,https://xuange923.github.io/Surveillance-Video-Understanding
+Honorable Mention,Video Anomaly & Safety Monitoring,CUVA (CVPR 2024 Causation Understanding of Video Anomaly),https://huggingface.co/datasets/fesvhtr/CUVA,https://github.com/fesvhtr/CUVA
+Honorable Mention,Video Anomaly & Safety Monitoring,VANE-Bench (NAACL 2025 Conversational LMM VAD Benchmark),https://huggingface.co/datasets/rohit901/VANE-Bench,https://github.com/rohit901/VANE-Bench
+Honorable Mention,Video Anomaly & Safety Monitoring,CHAD (Charlotte Multi-Camera Pose/Skeleton Anomaly Dataset),https://github.com/TeCSAR-UNCC/CHAD,https://github.com/TeCSAR-UNCC/CHAD
+Honorable Mention,Video Anomaly & Safety Monitoring,DVD (2025 Real-World Violence Detection Dataset; 2648 Clips),Search: DVD Comprehensive Dataset Advancing Violence Detection arXiv:2506.05372,Not publicly released
+Honorable Mention,Crowd Dynamics & Evacuation Simulation,DCFD (Dense Crowd Flow Dataset; 6 Hydrodynamic Regimes),https://github.com/shanshan-zys/HINN,https://github.com/shanshan-zys/HINN
+Honorable Mention,Crowd Flow Forecasting & Urban Mobility,LargeST (NeurIPS 2023; 8600 Sensors; 5-Year Spatio-Temporal Flow),https://github.com/liuxu77/LargeST,https://github.com/liuxu77/LargeST
+Honorable Mention,Privacy-Preserving & Wireless/Fall Sensing,OmniFall (Unified Staged-to-Wild 10-Dataset Fall Benchmark),https://huggingface.co/datasets/simplexsigil2/omnifall,https://github.com/simplexsigil/omnifall-experiments
+Honorable Mention,Privacy-Preserving & Wireless/Fall Sensing,MM-Fi (NeurIPS 2023; 5-Modality Wi-Fi/mmWave/LiDAR 4D Human Sensing),https://github.com/ybhbingo/MMFi_dataset,https://ntu-aiot-lab.github.io/mm-fi

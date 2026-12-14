@@ -1,0 +1,100 @@
+Paper ID,Domain,Dataset Name,Dataset URL or Direct Search Keyword (if URL wasnt exist),Source Code / Project URL
+arXiv:2605.17042,Crowd Counting & Density Estimation,RGBT-CC,https://github.com/chen-judge/RGBTCrowdCounting,https://github.com/cha15yq/TDCount
+arXiv:2605.17042,Crowd Counting & Density Estimation,DroneRGBT,https://github.com/VisDrone/DroneRGBT,https://github.com/cha15yq/TDCount
+arXiv:2606.03646,Crowd Counting & Density Estimation,RGBT-CC (5%/10%/40% Semi-Supervised Splits),https://github.com/chen-judge/RGBTCrowdCounting,https://github.com/HenryCilence/Semi-supervised-Multimodal-Crowd-Counting
+arXiv:2606.03646,Crowd Counting & Density Estimation,DroneRGBT (5%/10%/40% Semi-Supervised Splits),https://github.com/VisDrone/DroneRGBT,https://github.com/HenryCilence/Semi-supervised-Multimodal-Crowd-Counting
+arXiv:2606.14297,Crowd Counting & Density Estimation,Curated Hajj Crowd Dataset (993 anonymized frames),Search: Pix2Pix-Hybrid 993 Hajj crowd 2606.14297,Not publicly released
+arXiv:2606.14297,Crowd Counting & Density Estimation,CrowdH-Mix-469 (Mixed Real-Synthetic Evaluation Set),Search: CrowdH-Mix-469 Pix2Pix-Hybrid 2606.14297,Not publicly released
+arXiv:2606.14297,Crowd Counting & Density Estimation,UCF_CC_50 (Cross-Domain Test),https://www.crcv.ucf.edu/data/ucf-cc-50/,Not publicly released
+arXiv:2606.14297,Crowd Counting & Density Estimation,UCF-QNRF (Cross-Domain Test),https://www.crcv.ucf.edu/data/ucf-qnrf/,Not publicly released
+arXiv:2606.14297,Crowd Counting & Density Estimation,Hajj and Umrah Crowd Management Dataset (Cited in Related Work),https://www.kaggle.com/datasets/ziya07/hajj-and-umrah-crowd-management-dataset,Not publicly released
+arXiv:2606.18566,Crowd Counting & Density Estimation,LC-Crowd (Real-World Low-Light Crowd Dataset),Search: LC-Crowd Multi-Modal Hyper-Graph Fusion 2606.18566,Code in supplementary material (datasets upon acceptance)
+arXiv:2606.18566,Crowd Counting & Density Estimation,SHA_Dark (Synthetic Low-Light ShanghaiTech Part A),Search: SHA_Dark LCNet 2606.18566 (Base: https://github.com/desenzhou/ShanghaiTechDataset),Code in supplementary material (datasets upon acceptance)
+arXiv:2606.18566,Crowd Counting & Density Estimation,SHB_Dark (Synthetic Low-Light ShanghaiTech Part B),Search: SHB_Dark LCNet 2606.18566 (Base: https://github.com/desenzhou/ShanghaiTechDataset),Code in supplementary material (datasets upon acceptance)
+arXiv:2607.07322,Crowd Counting & Density Estimation,HAJJv2-CrowdCount (Per-Second Count Annotations),https://github.com/reem-8899/HAJJv2-CrowdCount,https://github.com/reem-8899/HAJJv2-CrowdCount
+arXiv:2607.07322,Crowd Counting & Density Estimation,HAJJv2 (Source Surveillance Videos),https://github.com/KAU-Smart-Crowd/HAJJv2_dataset,https://github.com/reem-8899/HAJJv2-CrowdCount
+arXiv:2608.15213,Crowd Counting & Density Estimation,NWPU-Crowd,https://www.crowdbenchmark.com/nwpucrowd.html,Not publicly released
+arXiv:2608.15213,Crowd Counting & Density Estimation,UCF-QNRF,https://www.crcv.ucf.edu/data/ucf-qnrf/,Not publicly released
+arXiv:2608.15213,Crowd Counting & Density Estimation,ShanghaiTech Part A & Part B,https://github.com/desenzhou/ShanghaiTechDataset,Not publicly released
+arXiv:2608.17625,Crowd Counting & Density Estimation,DroneCrowd (Track A/B/C),https://github.com/VisDrone/DroneCrowd,Not extracted (released run tables & scripts referenced without URL in available paper text)
+arXiv:2609.23012,Crowd Counting & Density Estimation,ShanghaiTech Part A & Part B,https://github.com/desenzhou/ShanghaiTechDataset,Not publicly released
+arXiv:2609.23012,Crowd Counting & Density Estimation,UCF-QNRF,https://www.crcv.ucf.edu/data/ucf-qnrf/,Not publicly released
+arXiv:2609.23012,Crowd Counting & Density Estimation,NWPU-Crowd,https://www.crowdbenchmark.com/nwpucrowd.html,Not publicly released
+arXiv:2610.10396,Crowd Counting & Density Estimation,ShanghaiTech Part A & Part B,https://github.com/desenzhou/ShanghaiTechDataset,https://github.com/infinite0522/GDSNet-Gaussian-Density-Splatting-Network
+arXiv:2610.10396,Crowd Counting & Density Estimation,JHU-Crowd++,http://www.crowd-counting.com/,https://github.com/infinite0522/GDSNet-Gaussian-Density-Splatting-Network
+arXiv:2610.10396,Crowd Counting & Density Estimation,UCF-QNRF,https://www.crcv.ucf.edu/data/ucf-qnrf/,https://github.com/infinite0522/GDSNet-Gaussian-Density-Splatting-Network
+arXiv:2610.10396,Crowd Counting & Density Estimation,NWPU-Crowd,https://www.crowdbenchmark.com/nwpucrowd.html,https://github.com/infinite0522/GDSNet-Gaussian-Density-Splatting-Network
+arXiv:2608.09908,Video Anomaly & Safety Monitoring,UCF-Crime,https://www.crcv.ucf.edu/projects/real-world/,https://github.com/lessiYin/CEAVAD
+arXiv:2608.09908,Video Anomaly & Safety Monitoring,XD-Violence,https://roc-ng.github.io/XD-Violence/,https://github.com/lessiYin/CEAVAD
+arXiv:2608.09908,Video Anomaly & Safety Monitoring,UBnormal,https://github.com/lilygeorgescu/UBnormal,https://github.com/lessiYin/CEAVAD
+arXiv:2609.31753,Video Anomaly & Safety Monitoring,ShanghaiTech Campus (VAD),https://svip-lab.github.io/dataset/campus_dataset.html,https://github.com/ppworkhard/INTERACT
+arXiv:2609.31753,Video Anomaly & Safety Monitoring,CUHK Avenue,http://www.cse.cuhk.edu.hk/leojia/projects/detectabnormal/dataset.html,https://github.com/ppworkhard/INTERACT
+arXiv:2609.31753,Video Anomaly & Safety Monitoring,NWPU Campus_sub (Curated Subset of NWPU Campus),https://campusvad.github.io/,https://github.com/ppworkhard/INTERACT
+arXiv:2609.31753,Video Anomaly & Safety Monitoring,Quadruped Robot Preliminary Evaluation Footage,Search: INTERACT Quadruped Robot 2609.31753,https://github.com/ppworkhard/INTERACT
+arXiv:2610.31478,Video Anomaly & Safety Monitoring,UCF-Crime,https://www.crcv.ucf.edu/projects/real-world/,https://github.com/kdawoud91/MoG-VLM
+arXiv:2610.31478,Video Anomaly & Safety Monitoring,XD-Violence,https://roc-ng.github.io/XD-Violence/,https://github.com/kdawoud91/MoG-VLM
+arXiv:2610.31478,Video Anomaly & Safety Monitoring,MSAD (Multi-Scenario Anomaly Detection),https://msad-dataset.github.io/,https://github.com/kdawoud91/MoG-VLM
+arXiv:2610.31478,Video Anomaly & Safety Monitoring,ShanghaiTech Campus (VAD),https://svip-lab.github.io/dataset/campus_dataset.html,https://github.com/kdawoud91/MoG-VLM
+arXiv:2610.32073,Video Anomaly & Safety Monitoring,XD-Violence,https://roc-ng.github.io/XD-Violence/,https://github.com/muleina/XAVAD
+arXiv:2610.32073,Video Anomaly & Safety Monitoring,UCF-Crime,https://www.crcv.ucf.edu/projects/real-world/,https://github.com/muleina/XAVAD
+arXiv:2610.32073,Video Anomaly & Safety Monitoring,HIVAU-70k (XD-Violence & UCF-Crime Subsets),https://github.com/pipixin321/HolmesVAU,https://github.com/muleina/XAVAD
+arXiv:2610.32073,Video Anomaly & Safety Monitoring,Simuletic Synthetic Weapon Detection CCTV Dataset,https://www.kaggle.com/dsv/13839403,https://github.com/muleina/XAVAD
+arXiv:2610.32073,Video Anomaly & Safety Monitoring,Simuletic Synthetic Knife Detection CCTV Dataset,https://simuletic.com,https://github.com/muleina/XAVAD
+arXiv:2610.32486,Video Anomaly & Safety Monitoring,XD-Violence,https://roc-ng.github.io/XD-Violence/,https://github.com/kdawoud91/SAAF
+arXiv:2610.32486,Video Anomaly & Safety Monitoring,UCF-Crime,https://www.crcv.ucf.edu/projects/real-world/,https://github.com/kdawoud91/SAAF
+arXiv:2610.32486,Video Anomaly & Safety Monitoring,MSAD (Multi-Scenario Anomaly Detection),https://msad-dataset.github.io/,https://github.com/kdawoud91/SAAF
+arXiv:2610.32486,Video Anomaly & Safety Monitoring,ShanghaiTech Campus (VAD),https://svip-lab.github.io/dataset/campus_dataset.html,https://github.com/kdawoud91/SAAF
+arXiv:2611.24762,Video Anomaly & Safety Monitoring,A3Bench (Aggressive Action & Association Video Benchmark),https://huggingface.co/datasets/A3Bench/aggressive-behavior-videos,https://github.com/austincbaker/A3Bench
+arXiv:2611.24762,Video Anomaly & Safety Monitoring,UCF-Crime (Source Video Corpus for A3Bench),https://www.crcv.ucf.edu/projects/real-world/,https://github.com/austincbaker/A3Bench
+arXiv:2611.24762,Video Anomaly & Safety Monitoring,RWF-2000 (Source Video Corpus for A3Bench),https://github.com/mchengny/RWF2000-Video-Database-for-Violence-Detection,https://github.com/austincbaker/A3Bench
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,Instruct2Alert 100-Scenario Benchmark (Annotations & YouTube Sources),https://github.com/yoelshin-postech/Instruct2Alert,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,AI-Hub Abnormal Behavior CCTV Video Data (ID 171),https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=171,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,AI-Hub Intelligent Surveillance Service CCTV Video Data (ID 71850),https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71850,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,AI-Hub Multi-Angle CCTV Daily-Life Safety Data (ID 71953),https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71953,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,NWPU Campus,https://campusvad.github.io/,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,iSafetyBench,https://github.com/iSafetyBench/data,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,UCF-Crime,https://www.crcv.ucf.edu/projects/real-world/,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2612.12805,Video Anomaly & Safety Monitoring,WEDA-FALL (Illustrative Fall/ADL Videos),https://github.com/joaojtmarques/WEDA-FALL,https://github.com/yoelshin-postech/Instruct2Alert
+arXiv:2603.24936,Detection & Tracking / Trajectory Prediction,ETH/UCY (ETH; HOTEL; UNIV; ZARA1; ZARA2),https://github.com/agrimgupta92/sgan,Not publicly released
+arXiv:2603.24936,Detection & Tracking / Trajectory Prediction,Stanford Drone Dataset (SDD),https://cvgl.stanford.edu/projects/uav_data/,Not publicly released
+arXiv:2605.15424,Detection & Tracking / Trajectory Prediction,NBA Player Movements (NBA-Full; Scoring; Rebounding),https://github.com/linouk23/NBA-Player-Movements,https://github.com/vita-epfl/Social-Mamba
+arXiv:2605.15424,Detection & Tracking / Trajectory Prediction,Stanford Drone Dataset (SDD),https://cvgl.stanford.edu/projects/uav_data/,https://github.com/vita-epfl/Social-Mamba
+arXiv:2605.15424,Detection & Tracking / Trajectory Prediction,JRDB (JackRabbot Dataset and Benchmark),https://jrdb.erc.monash.edu/,https://github.com/vita-epfl/Social-Mamba
+arXiv:2607.11939,Detection & Tracking / Trajectory Prediction,ETH/UCY (ETH; HOTEL; UNIV; ZARA1; ZARA2),https://github.com/agrimgupta92/sgan,https://github.com/imamahasane/TSCA-Net
+arXiv:2607.11939,Detection & Tracking / Trajectory Prediction,Stanford Drone Dataset (SDD),https://cvgl.stanford.edu/projects/uav_data/,https://github.com/imamahasane/TSCA-Net
+arXiv:2609.07685,Detection & Tracking / Trajectory Prediction,CrowdTraj (5 Dense Crowd Scenes: DM; DE; VB; P1; PA),Search: CrowdTraj Wijaya 2609.07685 (Lab page lists N/A Yet),https://www.behavioural-ai.com/research/multimodal-human-behaviour-understanding
+arXiv:2610.19369,Detection & Tracking / Trajectory Prediction,MOT17,https://motchallenge.net/data/MOT17/,https://github.com/ultralytics/ultralytics ; https://github.com/mikel-brostrom/boxmot (third-party toolkits cited)
+arXiv:2610.19369,Detection & Tracking / Trajectory Prediction,MOT20,https://motchallenge.net/data/MOT20/,https://github.com/ultralytics/ultralytics ; https://github.com/mikel-brostrom/boxmot (third-party toolkits cited)
+arXiv:2610.19369,Detection & Tracking / Trajectory Prediction,SOMPT22,https://sompt22.github.io/,https://github.com/ultralytics/ultralytics ; https://github.com/mikel-brostrom/boxmot (third-party toolkits cited)
+arXiv:2612.14489,Detection & Tracking / Trajectory Prediction,MS COCO (2017 Detection & Instance Segmentation),https://cocodataset.org/,https://github.com/Intellindust-AI-Lab/H2-DETR
+arXiv:2612.14489,Detection & Tracking / Trajectory Prediction,Objects365 (Pretraining),https://www.objects365.org/,https://github.com/Intellindust-AI-Lab/H2-DETR
+arXiv:2612.14489,Detection & Tracking / Trajectory Prediction,VisDrone (Aerial Small-Object Detection),https://github.com/VisDrone/VisDrone-Dataset,https://github.com/Intellindust-AI-Lab/H2-DETR
+arXiv:2606.05185,Disaster Risk & Emergency Response,CrowdHuman (Component of Composite YOLOv8 Fine-Tuning Set),https://www.crowdhuman.org/,Not publicly released
+arXiv:2610.31944,Disaster Risk & Emergency Response,Region Skane (Sweden) Historical Ambulance Trip Dataset (2-Year EMS Records),Search: Skane ambulance trip data Abid 2610.31944,Not publicly released
+arXiv:2612.07477,Disaster Risk & Emergency Response,Copenhagen Simulated Urban Flash Flood Maps & Rainfall Scenarios,Search: Ambulance Dispatching Under Urban Flooding Copenhagen 2612.07477,Link to be added in camera-ready version
+arXiv:2612.07477,Disaster Risk & Emergency Response,OpenStreetMap (Copenhagen Road Network),https://www.openstreetmap.org/,Link to be added in camera-ready version
+arXiv:2612.07477,Disaster Risk & Emergency Response,Copenhagen EMS Emergency Call Rate Calibration Data (Moller et al.),Search: Why and when citizens call for emergency help 211193 Copenhagen,Link to be added in camera-ready version
+arXiv:2612.08360,Disaster Risk & Emergency Response,Caravan v1.6 (Global Large-Sample Hydrology),https://doi.org/10.5281/zenodo.15529786,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,HydroBASINS v1c,https://www.hydrosheds.org/products/hydrobasins,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,FPA FOD (7th Edition; 1992-2024 US Wildfire Occurrence),https://doi.org/10.2737/RDS-2013-0009.7,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,gridMET (Gridded Surface Meteorological Data),https://www.climatologylab.org/gridmet.html,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,NIFC National GACC Boundaries,https://hub.arcgis.com/datasets/nifc::national-gacc-boundaries,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,USGS ComCat & Did You Feel It (DYFI; M>=4.5; 2000-2024),https://earthquake.usgs.gov/earthquakes/search/,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,USGS NSHM (National Seismic Hazard Model Domain Boundary),https://pubs.usgs.gov/publication/70211034,https://peng-luo.com/geocrc/
+arXiv:2612.08360,Disaster Risk & Emergency Response,GHS-POP 2020 (Release R2023A Population Grid),https://doi.org/10.2905/2FF68A52-5B5B-4A22-8F40-C41DA8332CFE,https://peng-luo.com/geocrc/
+arXiv:2607.17758,Crowd Flow Forecasting & Urban Mobility,SAIL2025 Event Dataset (Amsterdam CMSA; 11 Sensors; 90-sec Resolution),Search: SAIL2025 Crowd Monitoring System Amsterdam pedestrian flow,Not publicly released
+arXiv:2609.16415,Crowd Flow Forecasting & Urban Mobility,Melbourne Pedestrian Counting System (16 Sensors; 2010-2017 Hourly),https://data.melbourne.vic.gov.au/Transport/Pedestrian-Counting-System-2009-to-Present-counts-/b2ak-trbp,Not publicly released
+arXiv:2609.16415,Crowd Flow Forecasting & Urban Mobility,SAIL2025 Event Dataset (Amsterdam CMSA; 11 Sensors; 3-min Resolution),Search: SAIL2025 Crowd Monitoring System Amsterdam 3-minute pedestrian counts,Not publicly released
+arXiv:2609.12173,Crowd Flow Forecasting & Urban Mobility,Portland PBOT Manual Pedestrian Counts (101 Intersections),Search: Portland Bureau of Transportation manual pedestrian counts 101 intersections (Portal: http://portlandmaps.com/opendata),https://github.com/baharehgl/Pedestrian-Count-Estimations
+arXiv:2609.12173,Crowd Flow Forecasting & Urban Mobility,Strava Metro Pedestrian Activity Data,https://metro.strava.com/,https://github.com/baharehgl/Pedestrian-Count-Estimations
+arXiv:2609.12173,Crowd Flow Forecasting & Urban Mobility,OpenStreetMap (Extracted via OSMnx),https://www.openstreetmap.org/,https://github.com/baharehgl/Pedestrian-Count-Estimations
+arXiv:2609.12173,Crowd Flow Forecasting & Urban Mobility,U.S. Census American Community Survey (ACS),https://www.census.gov/programs-surveys/acs/about.html,https://github.com/baharehgl/Pedestrian-Count-Estimations
+arXiv:2609.12173,Crowd Flow Forecasting & Urban Mobility,U.S. Census LEHD (Longitudinal Employer-Household Dynamics),Search: U.S. Census Bureau LEHD Longitudinal Employer-Household Dynamics,https://github.com/baharehgl/Pedestrian-Count-Estimations
+arXiv:2606.29212,Crowd Dynamics & Evacuation Simulation,Custom Synthetic Agent-Based Multi-Room Evacuation Simulation Scenarios,Search: Cognition-Emotion-Personality Framework Emergency Evacuations Lygizou,Not publicly released
+arXiv:2612.14653,Crowd Dynamics & Evacuation Simulation,CrowdQueue (Dense Crowd Queue Simulation Benchmark),Search: CrowdQueue CrowdSPH 2612.14653,Not extracted (not publicly verified in available paper text)
+arXiv:2612.14653,Crowd Dynamics & Evacuation Simulation,Controlled Bottleneck & Unseen Corridor Width Pedestrian Trajectories (Julich Archive),https://ped.fz-juelich.de/da/,Not extracted (not publicly verified in available paper text)
+arXiv:2604.14250,Privacy-Preserving & Wireless/Fall Sensing,SCface (Surveillance Cameras Face Database),https://www.scface.org/,https://anonymous.4open.science/r/simhash-to-bch-fuzzy-extractor-C12A/README.md
+arXiv:2604.14250,Privacy-Preserving & Wireless/Fall Sensing,VGGFace2 (Cited in Paper References for Face Recognition),https://doi.ieeecomputersociety.org/10.1109/FG.2018.00020,https://anonymous.4open.science/r/simhash-to-bch-fuzzy-extractor-C12A/README.md
+arXiv:2607.25791,Privacy-Preserving & Wireless/Fall Sensing,UP-Fall Detection Dataset,https://sites.google.com/up.edu.mx/har-up/,https://github.com/Tresor-Koffi/FLASH-Impact-Fall-Detection
+arXiv:2607.25791,Privacy-Preserving & Wireless/Fall Sensing,UMAFall,https://figshare.com/articles/dataset/UMA_ADL_FALL_Dataset_zip/4214283,https://github.com/Tresor-Koffi/FLASH-Impact-Fall-Detection
+arXiv:2612.14895,Privacy-Preserving & Wireless/Fall Sensing,BeamSense (11-Class Livingroom & Kitchen BFI Subset),https://github.com/kfoysalhaque/BeamSense,https://github.com/LincanLi-X/BeamMamba
