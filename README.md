@@ -52,25 +52,3 @@ cat literature/papers.csv | head
 2. Run `./scripts/fetch_papers.sh` — downloads PDFs, validates, prompts to remove orphans
 3. Add metadata to `literature/papers.csv`
 4. Write notes in `literature/notes/ID-ShortName.md`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
